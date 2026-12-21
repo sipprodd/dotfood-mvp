@@ -1,0 +1,256 @@
+<resources>
+    <string name="app_name" translatable="false">dotfood</string>
+    <string name="instruction_number" translatable="false">%1$02d</string>
+    <string name="loading_favorites">Loading favorites</string>
+    <string name="catalog">Recipe catalog</string>
+    <string name="home">Home</string>
+    <string name="favorites">Favorites</string>
+    <string name="crafting">Crafting table</string>
+    <string name="crafting_title">Crafting Table</string>
+    <string name="craft_full">All nine slots are occupied. Remove a product first.</string>
+    <string name="craft_results_title">Recipes</string>
+    <string name="craft_results_loading">Loading…</string>
+    <string name="craft_results_error">Search failed</string>
+    <string name="craft_add_products">Add ingredients to get started</string>
+    <string name="craft_network_error">Couldn’t check all recipes</string>
+    <string name="craft_no_matches">No matching recipes</string>
+    <string name="craft_limited">Only checked recipes are shown.</string>
+    <string name="craft_search">Search products</string>
+    <string name="craft_no_products">No ingredients found</string>
+    <string name="craft_empty_slot">Empty slot %1$d. Choose a product</string>
+    <string name="craft_remove_slot">Remove %1$s</string>
+    <string name="craft_only_complete">Only using selected products</string>
+    <string name="craft_products">Products</string>
+    <string name="craft_progress">%1$d of %2$d ingredients</string>
+    <string name="craft_ready">Ready to cook</string>
+    <string name="craft_missing">Missing (%1$d): %2$s</string>
+    <string name="search_hint">Search recipes</string>
+    <string name="edit_search">Edit search</string>
+    <string name="clear_search">Clear search</string>
+    <string name="filters">Filters</string>
+    <string name="filter_remove">Remove filter %1$s</string>
+    <string name="allergen_notice">Allergen data may be incomplete. Always check ingredients.</string>
+    <string name="dish_type">Dish type</string>
+    <string name="cuisine">Cuisine</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="allergens">Allergens</string>
+    <string name="reset">Reset</string>
+    <string name="apply_filters">Apply</string>
+    <string name="show_filters">Show</string>
+    <string name="collapse_filters">Collapse</string>
+    <string name="load_catalog_error">Couldn’t load recipes</string>
+    <string name="load_categories_error">Couldn’t load more recipes</string>
+    <string name="no_results">No recipes found</string>
+    <string name="no_recipes">No recipes available</string>
+    <string name="loading_recipes">Loading recipes</string>
+    <string name="no_internet">No internet connection</string>
+    <string name="retry">Try again</string>
+    <string name="favorite_add">Save to favorites</string>
+    <string name="favorite_remove">Remove from favorites</string>
+    <string name="recipe_card_metadata">%1$s • %2$s</string>
+    <string name="no_photo">No photo</string>
+    <string name="favorite_load_error">Couldn’t load favorites.</string>
+    <string name="favorite_save_error">Couldn’t save the recipe.</string>
+    <string name="favorite_remove_error">Couldn’t remove the recipe.</string>
+    <string name="favorites_empty">No favorites yet</string>
+    <string name="back">Back</string>
+    <string name="recipe_missing">Recipe not found.</string>
+    <string name="recipe_load_error">Couldn’t load this recipe</string>
+    <string name="link_error">Couldn’t open the link.</string>
+    <string name="ingredients_missing">No ingredients listed.</string>
+    <string name="instructions">Instructions</string>
+    <string name="instructions_missing">No instructions provided.</string>
+    <string name="watch_video">Watch video</string>
+    <string name="recipe_source">Recipe source</string>
+    <string name="serving">Serving</string>
+    <string name="tip">Tip</string>
+    <string name="loading_recipe">Loading recipe</string>
+    <string name="category_beef">Beef</string>
+    <string name="category_breakfast">Breakfast</string>
+    <string name="category_chicken">Chicken</string>
+    <string name="category_dessert">Dessert</string>
+    <string name="category_goat">Goat</string>
+    <string name="category_lamb">Lamb</string>
+    <string name="category_miscellaneous">Miscellaneous</string>
+    <string name="category_pasta">Pasta</string>
+    <string name="category_pork">Pork</string>
+    <string name="category_seafood">Seafood</string>
+    <string name="category_side">Side dishes</string>
+    <string name="category_starter">Starters</string>
+    <string name="category_vegan">Vegan</string>
+    <string name="category_vegetarian">Vegetarian</string>
+    <string-array name="dish_options">
+        <item>Beef</item>
+        <item>Chicken</item>
+        <item>Fish and seafood</item>
+        <item>Pasta</item>
+        <item>Breakfast</item>
+        <item>Starters</item>
+        <item>Side dishes</item>
+        <item>Desserts</item>
+        <item>Vegetarian dishes</item>
+    </string-array>
+    <string-array name="cuisine_options">
+        <item>Italian</item>
+        <item>Japanese</item>
+        <item>Indian</item>
+        <item>Mexican</item>
+        <item>French</item>
+        <item>Chinese</item>
+        <item>Thai</item>
+        <item>Greek</item>
+    </string-array>
+    <string-array name="ingredient_options">
+        <item>Chicken breast</item>
+        <item>Rice</item>
+        <item>Potatoes</item>
+        <item>Tomatoes</item>
+        <item>Garlic</item>
+        <item>Onion</item>
+        <item>Chickpeas</item>
+        <item>Mushrooms</item>
+    </string-array>
+    <string-array name="allergen_options">
+        <item>Exclude milk and dairy</item>
+        <item>Exclude eggs</item>
+        <item>Exclude fish</item>
+        <item>Exclude crustaceans</item>
+        <item>Exclude molluscs</item>
+        <item>Exclude peanuts</item>
+        <item>Exclude tree nuts</item>
+        <item>Exclude soy</item>
+        <item>Exclude wheat</item>
+        <item>Exclude sesame</item>
+    </string-array>
+    <plurals name="craft_results">
+        <item quantity="one">%1$d recipe</item>
+        <item quantity="other">%1$d recipes</item>
+    </plurals>
+
+    <string name="settings_open">Open options menu</string>
+    <string name="settings_faq">FAQ</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_about">About</string>
+
+    <string name="faq_title">Questions and answers</string>
+    <string name="faq_expanded">Expanded</string>
+    <string name="faq_collapsed">Collapsed</string>
+    <string name="faq_offline_question">Can I use dotfood without internet?</string>
+    <string name="faq_offline_answer">Recipes previously saved to Favorites can be opened offline. New recipes and search results come from TheMealDB and need an internet connection.</string>
+    <string name="faq_crafting_question">How does the crafting table work?</string>
+    <string name="faq_crafting_answer">Add the ingredients you have. The table finds recipes that match them and shows missing ingredients. Check the full recipe before cooking.</string>
+    <string name="faq_favorites_question">How do I save a recipe?</string>
+    <string name="faq_favorites_answer">Tap the heart on a recipe card or its details page. Saved recipes remain available in Favorites, including offline.</string>
+    <string name="faq_allergens_question">Can I trust the allergen filters?</string>
+    <string name="faq_allergens_answer">The filters exclude recipes with a detected allergen and do not treat unknown ingredients as safe. TheMealDB data may still be incomplete or inaccurate, so no filter can guarantee a dish is safe. Check ingredients yourself.</string>
+    <string name="faq_missing_question">Why are some recipes missing?</string>
+    <string name="faq_missing_answer">The catalog depends on TheMealDB. A dish may not be in its data, or search and filters may hide it. Allergen exclusions also hide recipes whose full ingredient list cannot be checked.</string>
+    <string name="feedback_title">Feedback</string>
+    <string name="feedback_category">Category</string>
+    <string name="feedback_bug">Bug</string>
+    <string name="feedback_idea">Suggestion</string>
+    <string name="feedback_other">Other</string>
+    <string name="feedback_message">Your message</string>
+    <string name="feedback_open_telegram">Send in Telegram</string>
+    <string name="feedback_open_email">Send in Email</string>
+    <string name="feedback_close">Close</string>
+    <string name="feedback_copy">Copy message</string>
+    <string name="feedback_app_unavailable">App unavailable</string>
+    <string name="feedback_copy_hint">Copy your message to send it later.</string>
+    <string name="feedback_email_subject">dotfood feedback · %1$s</string>
+    <string name="feedback_email_body">Category: %1$s\nApp version: %2$s\n\n%3$s</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_mealdb">TheMealDB — recipe source</string>
+    <string name="about_licenses">Licenses</string>
+    <string name="about_license_details">AndroidX Room, AndroidX DataStore, Retrofit, Coil, and Kotlin Serialization are licensed under Apache License 2.0.</string>
+
+    <string name="craft_category_all">All</string>
+    <string name="craft_check_variety">Check the required variety: %1$s</string>
+    <string name="craft_category_vegetables">Vegetables</string>
+    <string name="craft_category_meat">Meat &amp; fish</string>
+    <string name="craft_category_dairy">Dairy &amp; eggs</string>
+    <string name="craft_category_grains">Grains &amp; dough</string>
+    <string name="craft_category_legumes">Legumes &amp; nuts</string>
+    <string name="craft_category_fruit">Fruit</string>
+    <string name="craft_category_other">Other</string>
+    <string name="craft_item_potato">Potatoes</string>
+    <string name="craft_item_tomato">Tomatoes</string>
+    <string name="craft_item_cucumber">Cucumbers</string>
+    <string name="craft_item_carrot">Carrots</string>
+    <string name="craft_item_onion">Onions</string>
+    <string name="craft_item_garlic">Garlic</string>
+    <string name="craft_item_bell_pepper">Bell pepper</string>
+    <string name="craft_item_chili">Chili pepper</string>
+    <string name="craft_item_cabbage">Cabbage</string>
+    <string name="craft_item_broccoli">Broccoli</string>
+    <string name="craft_item_eggplant">Eggplant</string>
+    <string name="craft_item_zucchini">Zucchini</string>
+    <string name="craft_item_mushrooms">Mushrooms</string>
+    <string name="craft_item_corn">Corn</string>
+    <string name="craft_item_spinach">Spinach</string>
+    <string name="craft_item_lettuce">Lettuce</string>
+    <string name="craft_item_chicken">Chicken</string>
+    <string name="craft_item_beef">Beef</string>
+    <string name="craft_item_pork">Pork</string>
+    <string name="craft_item_lamb">Lamb</string>
+    <string name="craft_item_turkey">Turkey</string>
+    <string name="craft_item_bacon">Bacon</string>
+    <string name="craft_item_mince">Minced meat</string>
+    <string name="craft_item_sausage">Sausage</string>
+    <string name="craft_item_fish">Fish</string>
+    <string name="craft_item_salmon">Salmon</string>
+    <string name="craft_item_tuna">Tuna</string>
+    <string name="craft_item_shrimp">Shrimp</string>
+    <string name="craft_item_squid">Squid</string>
+    <string name="craft_item_crab">Crab</string>
+    <string name="craft_item_egg">Eggs</string>
+    <string name="craft_item_milk">Milk</string>
+    <string name="craft_item_cheese">Cheese</string>
+    <string name="craft_item_butter">Butter</string>
+    <string name="craft_item_sour_cream">Sour cream</string>
+    <string name="craft_item_cream">Cream</string>
+    <string name="craft_item_cottage_cheese">Cottage cheese</string>
+    <string name="craft_item_yogurt">Yogurt</string>
+    <string name="craft_item_kefir">Kefir</string>
+    <string name="craft_item_flour">Flour</string>
+    <string name="craft_item_rice">Rice</string>
+    <string name="craft_item_pasta">Pasta</string>
+    <string name="craft_item_buckwheat">Buckwheat</string>
+    <string name="craft_item_oats">Oats</string>
+    <string name="craft_item_semolina">Semolina</string>
+    <string name="craft_item_bulgur">Bulgur</string>
+    <string name="craft_item_couscous">Couscous</string>
+    <string name="craft_item_bread">Bread</string>
+    <string name="craft_item_lavash">Lavash</string>
+    <string name="craft_item_dough">Dough</string>
+    <string name="craft_item_noodles">Noodles</string>
+    <string name="craft_item_beans">Beans</string>
+    <string name="craft_item_peas">Peas</string>
+    <string name="craft_item_lentils">Lentils</string>
+    <string name="craft_item_chickpeas">Chickpeas</string>
+    <string name="craft_item_soybeans">Soybeans</string>
+    <string name="craft_item_peanuts">Peanuts</string>
+    <string name="craft_item_nuts">Nuts</string>
+    <string name="craft_item_apple">Apples</string>
+    <string name="craft_item_banana">Bananas</string>
+    <string name="craft_item_lemon">Lemon</string>
+    <string name="craft_item_orange">Orange</string>
+    <string name="craft_item_berries">Berries</string>
+    <string name="craft_item_pineapple">Pineapple</string>
+    <string name="craft_item_avocado">Avocado</string>
+    <string name="craft_item_salt">Salt</string>
+    <string name="craft_item_sugar">Sugar</string>
+    <string name="craft_item_honey">Honey</string>
+    <string name="craft_item_oil">Vegetable oil</string>
+    <string name="craft_item_tomato_paste">Tomato paste</string>
+    <string name="craft_item_mayonnaise">Mayonnaise</string>
+    <string name="craft_item_soy_sauce">Soy sauce</string>
+
+    <string name="allergen_check_incomplete">Recipes with unverified ingredients are hidden.</string>
+
+    <string name="unreadable_favorite">Couldn’t open a saved recipe</string>
+    <string name="delete_favorite">Remove from favorites</string>
+</resources>
