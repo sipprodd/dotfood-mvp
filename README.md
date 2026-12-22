@@ -1,33 +1,58 @@
 ![DotFood](assets/dotfood.jpg)
 
-**DotFood** is an Android app that finds recipes using ingredients you already have. Pick up to nine products, see which ingredients are missing from each dish, and save recipes for offline use.
+<h3 align="center">What can I cook with what I have?</h3>
 
-**Android 8.0+** · Kotlin · Jetpack Compose · [Alpha 2 release notes (Russian)](RELEASE_NOTES.md) · [MIT license](LICENSE)
+<p align="center">
+  DotFood for Android finds recipes based on up to nine ingredients.<br>
+  See what’s missing from each recipe and save favorites offline.
+</p>
 
-| Catalog | Crafting Table | Recipe | Favorites |
-|:---:|:---:|:---:|:---:|
-| ![Recipes by name and cuisine](screenshots/catalog.png) | ![Baingan Bharta with three of nine ingredients available](screenshots/matches.png) | ![Ingredient checklist for Arepa Pabellón](screenshots/recipe.png) | ![Saved recipes sorted by date](screenshots/favorites.png) |
+<p align="center">
+  <a href="#find-a-recipe">How it works</a> ·
+  <a href="#build-and-test">Build</a> ·
+  <a href="#project-structure">Code</a> ·
+  <a href="RELEASE_NOTES.md">Alpha 2 (RU)</a>
+</p>
+
+<p align="center">
+  <a href="screenshots/catalog.png"><img src="screenshots/catalog.png" width="23%" alt="Catalog with recipes by name and cuisine"></a>
+  <a href="screenshots/crafting-dark.png"><img src="screenshots/crafting-dark.png" width="23%" alt="Onion, garlic and tomato in the dark Crafting Table grid"></a>
+  <a href="screenshots/matches.png"><img src="screenshots/matches.png" width="23%" alt="Crafting Table showing three of nine ingredients for Baingan Bharta"></a>
+  <a href="screenshots/recipe-dark.png"><img src="screenshots/recipe-dark.png" width="23%" alt="Ingredient checklist for Arepa Pabellón in dark mode"></a>
+</p>
 
 <details>
-<summary>More screenshots</summary>
+<summary>View four more screenshots</summary>
 
-| Ingredients | Filters | Search | Dark mode |
-|:---:|:---:|:---:|:---:|
-| ![Onion, garlic and tomato in the nine-slot grid](screenshots/crafting.png) | ![Chicken, Indian cuisine and rice selected](screenshots/filters.png) | ![Search results for chicken](screenshots/search.png) | ![Catalog in dark mode](screenshots/dark.png) |
+<p align="center">
+  <a href="screenshots/filters.png"><img src="screenshots/filters.png" width="23%" alt="Filters with chicken, Indian cuisine and rice selected"></a>
+  <a href="screenshots/search.png"><img src="screenshots/search.png" width="23%" alt="Search results for chicken in dark mode"></a>
+  <a href="screenshots/favorites.png"><img src="screenshots/favorites.png" width="23%" alt="Favorites sorted by date"></a>
+  <a href="screenshots/dark.png"><img src="screenshots/dark.png" width="23%" alt="Catalog in dark mode"></a>
+</p>
 
 </details>
 
 ## Find a recipe
 
-In **Crafting Table**, select onions, garlic and tomatoes, then open **Recipes**. In the example above, all three appear in Baingan Bharta. The card lists the six ingredients you still need.
+Have **onions, garlic and tomatoes** on hand? Select them in **Crafting Table** and open **Recipes**. The example above shows Baingan Bharta. You have **3 of 9 ingredients**, and the card lists the six you still need.
 
-- **Matching** requires every distinct product you selected. Recipes with fewer missing ingredients appear first. Turn on **Only using selected products** to see complete matches. The matcher checks ingredient names and variants, so you still need to check quantities.
-- **Catalog** lets you search by name and filter by dish type, cuisine, ingredients and allergens. Allergen filters rely on the ingredient lists supplied by [TheMealDB](https://www.themealdb.com/), which can be incomplete.
-- **Favorites** stores ingredients and instructions on the device. Open saved recipes offline and group them by category or cuisine.
+- **Cook now.** Turn on **Only using selected products** to hide recipes with missing ingredients. Check quantities separately.
+- **Browse the catalog.** Search by name or filter by dish type, cuisine, ingredients and allergens. Allergen filters depend on [TheMealDB](https://www.themealdb.com/) ingredient lists, which can be incomplete.
+- **Save for later.** Add a recipe to **Favorites** to keep its ingredients and instructions on your device. Group saved recipes by category or cuisine and open them offline.
+
+<details>
+<summary>How DotFood ranks matches and counts results</summary>
+
+Each match includes every distinct ingredient you selected. DotFood checks ingredient names and variants, then shows recipes with the fewest missing ingredients first.
 
 New searches use TheMealDB. Each Crafting Table search checks up to 40 new recipes alongside saved and cached recipes. When the app reports a limited search, the count covers only the recipes it checked.
 
+</details>
+
 ## Build and test
+
+**Android 8.0+** · Kotlin · Jetpack Compose · [MIT License](LICENSE)
 
 Install JDK 25, Android SDK Platform 37.1 and Build Tools 36.0.0. Set `JAVA_HOME` and `ANDROID_HOME` to the JDK and Android SDK directories. The project includes the Gradle wrapper.
 
