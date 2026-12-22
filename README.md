@@ -1,4 +1,6 @@
-![DotFood](assets/dotfood.jpg)
+<p align="center">
+  <img src="assets/dotfood.gif" width="192" height="192" alt="DotFood logo switching between light and dark themes">
+</p>
 
 <h3 align="center">What can I cook with what I have?</h3>
 
@@ -15,20 +17,20 @@
 </p>
 
 <p align="center">
-  <a href="screenshots/catalog.png"><img src="screenshots/catalog.png" width="23%" alt="Catalog with recipes by name and cuisine"></a>
-  <a href="screenshots/crafting-dark.png"><img src="screenshots/crafting-dark.png" width="23%" alt="Onion, garlic and tomato in the dark Crafting Table grid"></a>
-  <a href="screenshots/matches.png"><img src="screenshots/matches.png" width="23%" alt="Crafting Table showing three of nine ingredients for Baingan Bharta"></a>
-  <a href="screenshots/recipe-dark.png"><img src="screenshots/recipe-dark.png" width="23%" alt="Ingredient checklist for Arepa Pabellón in dark mode"></a>
+  <a href="assets/gallery/catalog.svg"><img src="assets/gallery/catalog.svg" width="23%" alt="Catalog with recipes by name and cuisine"></a>
+  <a href="assets/gallery/crafting-dark.svg"><img src="assets/gallery/crafting-dark.svg" width="23%" alt="Onion, garlic and tomato in the dark Crafting Table grid"></a>
+  <a href="assets/gallery/matches.svg"><img src="assets/gallery/matches.svg" width="23%" alt="Crafting Table showing three of nine ingredients for Baingan Bharta"></a>
+  <a href="assets/gallery/recipe-dark.svg"><img src="assets/gallery/recipe-dark.svg" width="23%" alt="Ingredient checklist for Arepa Pabellón in dark mode"></a>
 </p>
 
 <details>
 <summary>View four more screenshots</summary>
 
 <p align="center">
-  <a href="screenshots/filters.png"><img src="screenshots/filters.png" width="23%" alt="Filters with chicken, Indian cuisine and rice selected"></a>
-  <a href="screenshots/search.png"><img src="screenshots/search.png" width="23%" alt="Search results for chicken in dark mode"></a>
-  <a href="screenshots/favorites.png"><img src="screenshots/favorites.png" width="23%" alt="Favorites sorted by date"></a>
-  <a href="screenshots/dark.png"><img src="screenshots/dark.png" width="23%" alt="Catalog in dark mode"></a>
+  <a href="assets/gallery/filters.svg"><img src="assets/gallery/filters.svg" width="23%" alt="Filters with chicken, Indian cuisine and rice selected"></a>
+  <a href="assets/gallery/search.svg"><img src="assets/gallery/search.svg" width="23%" alt="Search results for chicken in dark mode"></a>
+  <a href="assets/gallery/favorites.svg"><img src="assets/gallery/favorites.svg" width="23%" alt="Favorites sorted by date"></a>
+  <a href="assets/gallery/dark.svg"><img src="assets/gallery/dark.svg" width="23%" alt="Catalog in dark mode"></a>
 </p>
 
 </details>
