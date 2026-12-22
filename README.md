@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/dotfood.gif" width="192" height="192" alt="DotFood logo switching between light and dark themes">
+  <img src="assets/dotfood.gif" width="100%" alt="DotFood logo switching between light and dark themes">
 </p>
 
 <h3 align="center">What can I cook with what I have?</h3>
